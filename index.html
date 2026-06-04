@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Jim James Edakkara | Wireless Systems & 5G/6G Standards Researcher</title>
+  <meta name="description" content="Portfolio of Jim James Edakkara: 10+ years architecting 4G/5G networks, inventor on 18 patents, and MS Telecommunications researcher at the University of Maryland.">
+  <meta name="keywords" content="5G, 6G, 3GPP, Wireless Networks, NWDAF, Telecommunications, Cellular, LTE, Research, Patents, Reliance Jio, UMD">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Jim James Edakkara | 5G/6G Standards & AI-assisted Networks">
+  <meta property="og:description" content="10+ years in cellular core network architecture, 18 patents, and telecommunications research.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jimjed.github.io">
+  
+  <!-- Styling -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Dynamic Background Canvas & Glow Effect -->
+  <canvas id="network-canvas"></canvas>
+  <div class="glow-spot glow-spot-1"></div>
+  <div class="glow-spot glow-spot-2"></div>
+
+  <!-- Header Navigation -->
+  <header>
+    <nav class="navbar" id="main-nav">
+      <a href="#hero" class="nav-logo" id="logo-link">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        <span>JIM JAMES E.</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about" id="nav-about">About</a></li>
+        <li><a href="#skills" id="nav-skills">Skills</a></li>
+        <li><a href="#calculator" id="nav-calc">Calculator</a></li>
+        <li><a href="#experience" id="nav-experience">Experience</a></li>
+        <li><a href="#patents" id="nav-patents">Patents</a></li>
+        <li><a href="#projects" id="nav-projects">Projects</a></li>
+        <li><a href="#contact" id="nav-contact">Contact</a></li>
+      </ul>
+      <a href="Jim_Resume_As.pdf" class="nav-btn" target="_blank" id="resume-download-nav">View Resume</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="container hero-content">
+      <span class="hero-tagline" id="hero-subtitle-tag">Next-Gen Wireless Architecture</span>
+      <h1 class="hero-name" id="main-heading">Jim James Edakkara</h1>
+      
+      <div class="hero-title-wrapper">
+        <h2 class="hero-title" id="role-title">
+          I am a <span id="typing-text" class="accent">Wireless Systems Researcher</span>
+        </h2>
+      </div>
+      
+      <p class="hero-desc" id="hero-intro-text">
+        Telecommunications architect and 5G infrastructure leader with 10 years of experience architecting core network systems serving 500M+ subscribers. Specialist in 3GPP standards (Rel-15 through Rel-20) and AI-assisted wireless networks.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary" id="btn-hero-projects">Explore Projects</a>
+        <a href="#calculator" class="btn-secondary" id="btn-hero-calc">Try Erlang Calculator</a>
+      </div>
+
+      <!-- Quick Highlights Grid -->
+      <div class="stats-grid" id="stats-summary">
+        <div class="stat-card" id="stat-experience">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Years Exp</span>
+        </div>
+        <div class="stat-card" id="stat-patents">
+          <span class="stat-num">18</span>
+          <span class="stat-label">Patents</span>
+        </div>
+        <div class="stat-card" id="stat-gpa">
+          <span class="stat-num">4.0</span>
+          <span class="stat-label">UMD GPA</span>
+        </div>
+        <div class="stat-card" id="stat-subscribers">
+          <span class="stat-num">500M+</span>
+          <span class="stat-label">Subscribers</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container">
+    <div class="section-header">
+      <span class="section-tag">01 / Overview</span>
+      <h2 class="section-title">About Me</h2>
+      <div class="section-divider"></div>
+    </div>
+    
+    <div class="about-layout">
+      <div class="about-text">
+        <div class="highlight-box">
+          <p>"Bridging the gap between 3GPP cellular standards and AI-assisted network operations."</p>
+        </div>
+        <p>
+          I am currently pursuing my M.S. in Telecommunications at the University of Maryland, College Park, focusing on AI applications in 6G and next-generation wireless architectures.
+        </p>
+        <p>
+          Prior to this, I spent a decade as a <strong>4G-5G Network Architect & Technical Lead at Reliance Jio</strong>. During my tenure, I led the core network validation and deployment of 5G Standalone (SA) infrastructure that services over 500 million subscribers. My work involves designing custom call flows, validating advanced policy enforcement structures (URSP), and orchestrating multi-operator roaming integrations.
+        </p>
+        <p>
+          I have a deep passion for research and development in wireless protocols, cellular simulators, and ML predictive systems. As an inventor on 18 patents, I strive to advance technical standards in subscriber session management and network performance optimization.
+        </p>
+      </div>
+
+      <div class="about-visual">
+        <div class="visual-backdrop"></div>
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-label">Location</span>
+            <span class="info-value">Seattle, WA</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Current Role</span>
+            <span class="info-value">Graduate Researcher at UMD</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Email</span>
+            <span class="info-value">jimjedakkara@gmail.com</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">Industry Impact</span>
+            <span class="info-value">18 Patents (10 Google Patents)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="container">
+    <div class="section-header">
+      <span class="section-tag">02 / Technical Domain</span>
+      <h2 class="section-title">Core Competencies</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="skills-grid">
+      <!-- Category 1 -->
+      <div class="skill-category" id="skill-cat-standards">
+        <div class="skill-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="2" ry="2"/><path d="M7 2v20M17 2v20M2 12h20"/></svg>
+        </div>
+        <h3 class="skill-cat-title">Network Standards</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">5G SA/NSA</span>
+          <span class="skill-tag">4G LTE</span>
+          <span class="skill-tag">3GPP Rel-15 to Rel-20</span>
+          <span class="skill-tag">AMF / SMF / UPF</span>
+          <span class="skill-tag">URSP Policies</span>
+          <span class="skill-tag">VoNR / VoWiFi</span>
+          <span class="skill-tag">Roaming (N26)</span>
+          <span class="skill-tag">NAS / NGAP / S1AP</span>
+        </div>
+      </div>
+
+      <!-- Category 2 -->
+      <div class="skill-category" id="skill-cat-cloud">
+        <div class="skill-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+        </div>
+        <h3 class="skill-cat-title">Cloud & Testing</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">NFV Architecture</span>
+          <span class="skill-tag">Spirent Landslide</span>
+          <span class="skill-tag">Load Validation (100s Gbps)</span>
+          <span class="skill-tag">OpenStack</span>
+          <span class="skill-tag">ATP Execution</span>
+          <span class="skill-tag">MoP Creation</span>
+          <span class="skill-tag">Network Diagnostics</span>
+          <span class="skill-tag">Cloud Native VNFs</span>
+        </div>
+      </div>
+
+      <!-- Category 3 -->
+      <div class="skill-category" id="skill-cat-ml">
+        <div class="skill-icon">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+        </div>
+        <h3 class="skill-cat-title">Research & ML</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">6G AI Integration</span>
+          <span class="skill-tag">LSTM / Deep Learning</span>
+          <span class="skill-tag">3GPP NWDAF</span>
+          <span class="skill-tag">SDR Prototyping</span>
+          <span class="skill-tag">Channel Modeling</span>
+          <span class="skill-tag">Rayleigh Fading Sim</span>
+          <span class="skill-tag">Open5GS / srsRAN</span>
+          <span class="skill-tag">Python Scripting</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Erlang B Calculator Section -->
+  <section id="calculator" class="container">
+    <div class="section-header">
+      <span class="section-tag">03 / Interactive Tool</span>
+      <h2 class="section-title">Traffic Engineering Calculator</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="calc-container" id="erlang-calculator-tool">
+      <div class="calc-intro">
+        <p>
+          Evaluate capacity versus performance using this live Erlang B Grade of Service (GOS) calculator. Perfect for dimensioning channels under realistic subscriber traffic loads.
+        </p>
+      </div>
+
+      <!-- Mode Selector Tabs -->
+      <div class="calc-tabs">
+        <button class="calc-tab active" data-tab="view-prob" id="tab-prob">Evaluate Blocking Probability</button>
+        <button class="calc-tab" data-tab="view-solve" id="tab-solve">Dimension Required Channels</button>
+      </div>
+
+      <!-- Tab 1: Evaluate Blocking Probability -->
+      <div class="calc-view active" id="view-prob">
+        <div class="calc-form">
+          <div class="form-group">
+            <label for="calc-load">Traffic Load (Erlangs)</label>
+            <input type="number" id="calc-load" value="25.5" step="0.1" min="0.01">
+          </div>
+          <div class="form-group">
+            <label for="calc-channels">Number of Channels (C)</label>
+            <input type="number" id="calc-channels" value="32" step="1" min="1">
+          </div>
+          <button class="calc-btn" id="btn-calc-prob">Calculate Grade of Service</button>
+        </div>
+
+        <div class="calc-result-panel" id="result-panel-prob">
+          <div class="result-placeholder" id="placeholder-prob">
+            <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 8v4m0 4h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+            <p>Enter inputs and click calculate to compute network performance.</p>
+          </div>
+          <div class="result-display" id="display-prob">
+            <div class="result-num-container">
+              <div class="result-val"><span id="res-prob-val">0.00</span>%</div>
+              <div class="result-unit">Blocking Probability (GOS)</div>
+            </div>
+            <div class="result-details">
+              <div class="result-row">
+                <span>Traffic Offered</span>
+                <span id="res-prob-load">0.00 Erlangs</span>
+              </div>
+              <div class="result-row">
+                <span>Total Channels Provided</span>
+                <span id="res-prob-channels">0</span>
+              </div>
+              <div class="result-row">
+                <span>Carried Traffic</span>
+                <span id="res-prob-carried">0.00 Erlangs</span>
+              </div>
+              <div class="result-row">
+                <span>Network Status</span>
+                <span><span class="result-badge" id="res-prob-status">Stable</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Solve Required Channels -->
+      <div class="calc-view" id="view-solve">
+        <div class="calc-form">
+          <div class="form-group">
+            <label for="solve-load">Traffic Load (Erlangs)</label>
+            <input type="number" id="solve-load" value="25.5" step="0.1" min="0.01">
+          </div>
+          <div class="form-group">
+            <label for="solve-gos">Target Grade of Service (%)</label>
+            <input type="number" id="solve-gos" value="2.0" step="0.1" min="0.001" max="99">
+          </div>
+          <button class="calc-btn" id="btn-calc-solve">Dimension Network</button>
+        </div>
+
+        <div class="calc-result-panel" id="result-panel-solve">
+          <div class="result-placeholder" id="placeholder-solve">
+            <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 8v4m0 4h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+            <p>Compute standard network dimensions based on traffic targets.</p>
+          </div>
+          <div class="result-display" id="display-solve">
+            <div class="result-num-container">
+              <div class="result-val" id="res-solve-val">0</div>
+              <div class="result-unit">Required Channels (Circuits)</div>
+            </div>
+            <div class="result-details">
+              <div class="result-row">
+                <span>Traffic Offered</span>
+                <span id="res-solve-load">0.00 Erlangs</span>
+              </div>
+              <div class="result-row">
+                <span>Target Blocking GOS</span>
+                <span id="res-solve-gos">2.0%</span>
+              </div>
+              <div class="result-row">
+                <span>Actual Blocking Prob</span>
+                <span id="res-solve-actual">0.00%</span>
+              </div>
+              <div class="result-row">
+                <span>Carried Traffic</span>
+                <span id="res-solve-carried">0.00 Erlangs</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience / Career Timeline -->
+  <section id="experience" class="container">
+    <div class="section-header">
+      <span class="section-tag">04 / Professional Career</span>
+      <h2 class="section-title">Technical Leadership Timeline</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="timeline" id="experience-timeline">
+      <!-- Item 1 -->
+      <div class="timeline-item right">
+        <div class="timeline-node"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">June 2015 – July 2025</span>
+          <h3 class="timeline-title">4G-5G Network Architect & Technical Lead</h3>
+          <span class="timeline-company">Reliance Jio • Navi Mumbai, India</span>
+          <ul class="timeline-list">
+            <li>Architected and validated the end-to-end 5G SA core network (AMF, SMF+PGW-C, UPF+PGW-U) servicing 500M+ subscribers across 22 circles.</li>
+            <li>Led UE Route Selection Policy (URSP) feature architecture and validation for Apple iOS and Android ecosystems.</li>
+            <li>Orchestrated cross-operator service integrations (e.g. Jio ↔ T-Mobile) and Location Services structures.</li>
+            <li>Drove key performance indicators (handover rates, dropped calls) and managed crisis response in war room scenarios.</li>
+            <li>Led virtual network element migration projects from legacy physical units to cloud-native NFV architecture.</li>
+            <li>Supervised validation test design using Spirent Landslide load engines (100s Gbps, millions of concurrent users).</li>
+            <li>Mentored and trained over 40 technical engineers from junior to AVP level.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Patents / Innovations Section -->
+  <section id="patents" class="container">
+    <div class="section-header">
+      <span class="section-tag">05 / IP & Patents</span>
+      <h2 class="section-title">Intellectual Property</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Patents Info Header -->
+    <div class="calc-intro">
+      <p style="margin-bottom: 2rem;">
+        Inventor on <strong>18 patents</strong> filed by Reliance Jio Infocomm Ltd., covering core improvements to 5G SA network architecture, subscriber session optimization, and traffic management (10 published in Google Patents, 8 pending).
+      </p>
+    </div>
+
+    <div class="patents-grid" id="patents-showcase">
+      <!-- Patent Card 1 -->
+      <div class="patent-card">
+        <div class="patent-icon-wrapper">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span class="patent-badge">Published</span>
+        </div>
+        <h3 class="patent-title">UE Route Selection Policy (URSP) Enforcement</h3>
+        <p class="patent-desc">A framework for dynamic routing configurations on iOS/Android devices to enforce subscription-based multi-slice access.</p>
+        <div class="patent-footer">
+          <span>Assignee: <span class="patent-owner">Reliance Jio</span></span>
+        </div>
+      </div>
+
+      <!-- Patent Card 2 -->
+      <div class="patent-card">
+        <div class="patent-icon-wrapper">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 11.03V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9"/><path d="M14 2h8v8"/><path d="M22 2l-9 9"/></svg>
+          <span class="patent-badge">Published</span>
+        </div>
+        <h3 class="patent-title">Multi-Operator Roaming Interface Optimization</h3>
+        <p class="patent-desc">Standardizing location lookup translation structures between interworking 5G Standalone core network domains (e.g. N26 interface).</p>
+        <div class="patent-footer">
+          <span>Assignee: <span class="patent-owner">Reliance Jio</span></span>
+        </div>
+      </div>
+
+      <!-- Patent Card 3 -->
+      <div class="patent-card">
+        <div class="patent-icon-wrapper">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 22V4c0-.5.2-1 .6-1.4C5 2.2 5.5 2 6 2h12c.5 0 1 .2 1.4.6.4.4.6.9.6 1.4v18l-8-4-8 4z"/></svg>
+          <span class="patent-badge pending">Pending</span>
+        </div>
+        <h3 class="patent-title">High-Throughput UPF Load Distribution</h3>
+        <p class="patent-desc">Algorithmic load splitting of user-plane traffic across containerized network function instances with sub-millisecond route calculations.</p>
+        <div class="patent-footer">
+          <span>Assignee: <span class="patent-owner">Reliance Jio</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="container">
+    <div class="section-header">
+      <span class="section-tag">06 / Code & Prototyping</span>
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- Category Filters -->
+    <div class="projects-filter-bar" id="filters-container">
+      <button class="filter-btn active" data-filter="all">All Repositories</button>
+      <button class="filter-btn" data-filter="5g">5G & Core</button>
+      <button class="filter-btn" data-filter="sim">Simulations</button>
+      <button class="filter-btn" data-filter="ml">AI & ML</button>
+    </div>
+
+    <div class="projects-grid" id="projects-list-container">
+      <!-- Project 1 -->
+      <div class="project-card" data-tags="5g,ml">
+        <div class="project-header">
+          <div class="project-folder-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/jimjed/ai-assisted-paging-5g" target="_blank" aria-label="GitHub Repository">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="project-title">ai-assisted-paging-5g</h3>
+          <p class="project-desc">AI-assisted mobility prediction for sequential paging optimization in 5G networks, reducing control-plane signaling using LSTM analytics aligned with 3GPP NWDAF.</p>
+        </div>
+        <div class="project-tech">
+          <span>Python</span>
+          <span>LSTM</span>
+          <span>3GPP NWDAF</span>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="project-card" data-tags="5g,sim">
+        <div class="project-header">
+          <div class="project-folder-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/jimjed/5G-SA-simulation" target="_blank" aria-label="GitHub Repository">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="project-title">5G-SA-simulation</h3>
+          <p class="project-desc">Configuration and orchestration scripts for a fully functional 5G Standalone (SA) network simulation. Uses ZMQ (ZeroMQ) as a virtual RF front-end, eliminating hardware requirements.</p>
+        </div>
+        <div class="project-tech">
+          <span>Bash</span>
+          <span>srsRAN</span>
+          <span>Open5GS</span>
+          <span>ZMQ</span>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="project-card" data-tags="sim">
+        <div class="project-header">
+          <div class="project-folder-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/jimjed/single-cell-cellular-network-simulation" target="_blank" aria-label="GitHub Repository">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="project-title">single-cell-cellular-network-simulation</h3>
+          <p class="project-desc">Single-Cell Cellular Network Simulation implementing Rayleigh & Okumura-Hata fading models to analyze capacity and coverage trade-offs.</p>
+        </div>
+        <div class="project-tech">
+          <span>Python</span>
+          <span>Discrete-Event Sim</span>
+          <span>DSP</span>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="project-card" data-tags="tools">
+        <div class="project-header">
+          <div class="project-folder-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/jimjed/Erlang-B-Calculator" target="_blank" aria-label="GitHub Repository">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="project-title">Erlang-B-Calculator</h3>
+          <p class="project-desc">Python scripting utility that generates high-precision Erlang B tables for telecom traffic capacity planning and hardware dimensioning.</p>
+        </div>
+        <div class="project-tech">
+          <span>Python</span>
+          <span>Traffic Math</span>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="project-card" data-tags="tools">
+        <div class="project-header">
+          <div class="project-folder-icon">
+            <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </div>
+          <div class="project-links">
+            <a href="https://github.com/jimjed/BillSplit" target="_blank" aria-label="GitHub Repository">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="project-title">BillSplit</h3>
+          <p class="project-desc">A client-side interactive web utility to split group tabs, calculate tips, and distribute receipts evenly.</p>
+        </div>
+        <div class="project-tech">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="container">
+    <div class="section-header">
+      <span class="section-tag">07 / Academic Background</span>
+      <h2 class="section-title">Education & Credentials</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="edu-grid">
+      <!-- Degree 1 -->
+      <div class="edu-card" id="edu-card-umd">
+        <div class="edu-header">
+          <div>
+            <h3 class="edu-title">M.S. in Telecommunications</h3>
+            <span class="edu-school">University of Maryland</span>
+          </div>
+          <div class="edu-meta">
+            <span class="edu-date">Expected: May 2027</span>
+            <span class="edu-loc">College Park, MD</span>
+            <span class="edu-gpa">GPA: 4.0 / 4.0</span>
+          </div>
+        </div>
+        <ul class="edu-details">
+          <li><strong>AI applications in 6G</strong>: Machine learning frameworks, deep networks, SVMs, predictive models.</li>
+          <li><strong>Digital Signal Processing</strong>: Software-Defined Radio (SDR) labs, modulation, coding, spectral efficiency.</li>
+          <li><strong>Cellular Networks</strong>: MIMO antenna architecture, physical layer specs, channel capacities.</li>
+        </ul>
+      </div>
+
+      <!-- Degree 2 -->
+      <div class="edu-card" id="edu-card-nit">
+        <div class="edu-header">
+          <div>
+            <h3 class="edu-title">B.Tech. in Electronics & Communication</h3>
+            <span class="edu-school">National Institute of Technology (NIT)</span>
+          </div>
+          <div class="edu-meta">
+            <span class="edu-date">Completed: May 2015</span>
+            <span class="edu-loc">Calicut, India</span>
+          </div>
+        </div>
+        <ul class="edu-details">
+          <li>Core foundation in electromagnetic theory, wireless signals, and microwave communication systems.</li>
+          <li>Completed senior thesis on wireless network capacity estimation models.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Footer Section -->
+  <footer id="contact" class="footer">
+    <div class="container footer-content">
+      <h2 class="footer-logo">Jim James Edakkara</h2>
+      <p class="footer-tagline">
+        Open for researcher positions, system architect opportunities, and standard-development collaborations in Seattle and remote.
+      </p>
+      
+      <div class="footer-socials">
+        <!-- LinkedIn Link -->
+        <a href="https://linkedin.com/in/jimjedakkara" target="_blank" class="social-link" id="link-linkedin" aria-label="LinkedIn Profile">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <!-- GitHub Link -->
+        <a href="https://github.com/jimjed" target="_blank" class="social-link" id="link-github" aria-label="GitHub Profile">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <!-- Email Link -->
+        <a href="mailto:jimjedakkara@gmail.com" class="social-link" id="link-email" aria-label="Send Email">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2026 Jim James Edakkara. All Rights Reserved.</p>
+        <p class="footer-credit">Built for <a href="https://jimjed.github.io" target="_blank">jimjed.github.io</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
